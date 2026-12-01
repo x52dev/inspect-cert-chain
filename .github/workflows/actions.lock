@@ -30,7 +30,7 @@ workflows:
         - 'nixbuild/nix-quick-install-action@v35'
         - 'release-plz/action@v0.5.148'
         - 'rust-lang/crates-io-auth-action@v1.0.6'
-        - 'taiki-e/setup-cross-toolchain-action@v1.42.0'
+        - 'taiki-e/setup-cross-toolchain-action@v1.43.1'
         - 'taiki-e/upload-rust-binary-action@v1.30.2'
     '.github/workflows/update-homebrew-tap.yml':
         - 'actions/checkout@v7.0.1'
@@ -126,9 +126,9 @@ dependencies:
         commit: 'sha1-cfdb7ed4ccc7c7dce37759eae89dc5674b469b39'
         owner_id: 43724913
         repo_id: 442947557
-    'taiki-e/setup-cross-toolchain-action@v1.42.0':
-        ref: 'v1.42.0'
-        commit: 'sha1-12b7ad4acfa95a1476779d6c06699b96ec1691f8'
+    'taiki-e/setup-cross-toolchain-action@v1.43.1':
+        ref: 'v1.43.1'
+        commit: 'sha1-0375eb1d01bea430aa3202965839a7092960a23b'
         owner_id: 43724913
         repo_id: 461571383
     'taiki-e/upload-rust-binary-action@v1.30.2':
