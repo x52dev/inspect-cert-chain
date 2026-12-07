@@ -10,7 +10,7 @@ edition = "2024"
 rust-version = "1.93"
 
 [dependencies]
-ansi-to-tui = "8"
+ansi-to-tui = "9"
 arboard = { version = "3", default-features = false }
 byteorder = "1"
 camino = "1"
