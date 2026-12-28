@@ -22,7 +22,7 @@ const-oid = { version = "0.10", features = ["db"] }
 crossterm = "0.29"
 der = { version = "0.8", features = ["std"] }
 eyre = "0.6"
-itertools = "0.15"
+itertools = "0.16"
 jiff = { version = "1", default-features = false, features = ["std"] }
 pem-rfc7468 = { version = "1", features = ["std"] }
 pkcs1 = { version = "0.7", features = ["std"] }
