@@ -50,7 +50,9 @@ fn fetch_cert_chain(host: &str, port: u16, server_name: &str) -> eyre::Result<Ve
         .with_context(|| format!("Invalid TLS server name: \"{server_name}\""))?
         .to_owned();
 
-    let mut config = rustls::ClientConfig::builder()
+    let provider = rustls::crypto::aws_lc_rs::default_provider();
+    let mut config = rustls::ClientConfig::builder_with_provider(Arc::new(provider))
+        .with_safe_default_protocol_versions()?
         .with_platform_verifier()?
         .with_no_client_auth();
 
