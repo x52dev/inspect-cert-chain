@@ -170,10 +170,6 @@ fn main() -> ExitCode {
 fn run(args: &Args) -> eyre::Result<ExitCode> {
     logging::init(args.verbose)?;
 
-    rustls::crypto::aws_lc_rs::default_provider()
-        .install_default()
-        .map_err(|_| eyre!("Failed to install TLS crypto provider"))?;
-
     let certs = if let Some(host) = &args.host {
         let server_name = args.server_name.as_deref().unwrap_or(host);
 
